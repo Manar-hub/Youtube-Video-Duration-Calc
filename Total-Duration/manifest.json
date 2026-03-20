@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube Total Duration",
+  "version": "1.0",
+  "description": "Calculates total duration of visible videos",
+  "permissions": ["scripting"],
+  "content_scripts": [
+    {
+      "matches": ["https://www.youtube.com/*"],
+      "js": ["content.js"]
+    }
+  ]
+}
